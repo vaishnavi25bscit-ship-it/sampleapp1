@@ -2,14 +2,8 @@
 
 Store session `.log` files inside `setup/keylogger/Windows/logs/` (for example, `2026-12-10__14-05-33.log`).
 
-<<<<<<< HEAD
 The commit agent (`setup/.agents/skills/commit-progression-changelog-builder/`) scans this folder for
 the most recently modified `.log` file and writes a 3–4 line comparison into `CHANGELOG.md`.
-=======
-The `/commit` skill (`.github/skills/commit/SKILL.md`) checks whether a `.log` file exists and
-may note its filename in the changelog report. It never reads or displays log contents, which may
-contain sensitive keystrokes.
->>>>>>> c3486bc ( add)
 
 ## Scripts (in `Windows/`)
 
